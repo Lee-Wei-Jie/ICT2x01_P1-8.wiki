@@ -10,7 +10,8 @@ Our small team is comprised of the following unique individuals:
 * Mohammad Shahmizan Bin Sham Affandi
 
 ## Meet The Objectives!
-For this project, our team has been bestowed with a 2-wheeled miniature car which we will creatively use to teach our users on the fundamentals of logical programming. The users will be able to interact, control and maneuver the miniature car through a web portal / dashboard.
+For this project, our team has been bestowed with a 2-wheeled miniature car which we will creatively use to teach our users on the fundamentals of logical programming. 
+The users will be able to interact, control and maneuver the miniature car through a web portal / dashboard.
 
 Listed below are some of the key features that are to be expected of this project.
 

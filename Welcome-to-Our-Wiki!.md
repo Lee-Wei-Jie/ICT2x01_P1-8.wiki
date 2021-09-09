@@ -31,6 +31,10 @@ Listed below are some of the key features that are to be expected of this projec
 
 
 ### Game
+1. Starting Point for the miniature car
+2. If / Else Statements
+3. For / While Loops
+4. End Point (Objective)
 > *With the ability to control the car, we will introduce objective-based tasks and questions requiring the students to tackle through to bring the car to it's destination!
 
 ## Future Plans & Review

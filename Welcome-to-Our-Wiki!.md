@@ -3,7 +3,7 @@ Welcome to the ICT2x01_P1-8 wiki!
 This group aims to improve the student's understanding of logical programming through a meaningful gamification interaction with a 2-wheeled miniature auto-mobile!
 
 ## Meet The Team!
-Our small team comprised of the following individuals:
+Our small team is comprised of the following unique individuals:
 * Crystal Choo Jia Xian
 * Koh Jia Cheng
 * Lee Wei Jie

@@ -19,7 +19,7 @@ Listed below are some of the key features that are to be expected of this projec
 
 ### Web Portal / Dashboard
 1. Provides the user with a platform to control the vehicle.
-2. Ability to reflect information relayed from the miniature car in real-time.
+2. Ability to reflect information relayed from the miniature car in real-time. 
 3. Provides a gamification platform to translate basic logical programming tasks from the web, to real-world objectives using the miniature car. 
 
 ### Miniature Car 

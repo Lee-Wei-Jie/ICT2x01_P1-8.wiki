@@ -38,7 +38,8 @@ Listed below are some of the key features that are to be expected of this projec
 
 
 ### Technicalities
-1. Implementation of security to ensure an isolated connection between the web portal and the car. Preventing any interference that may occur.
+1. Implementation of security to ensure an isolated connection between the web portal and the car. 
+Preventing any interference that may occur.
 2. User-friendliness of the web portal / dashboard.
 3. Intuitiveness of the logical programming game.
 

@@ -25,8 +25,8 @@ Listed below are some of the key features that are to be expected of this projec
 
 ### Miniature Car 
 1. Ability to freely control the miniature car from the web portal / dashboard (moving forward, backwards, right, left, etc.).
-2. Utilize the various sensors and motors on the car to guide the user through the game.
-3. Ability to relay the information off the sensors and motors back to the web portal / dashboard.
+2. Utilize the various sensors (UltraSonic, IR) and motors on the car to guide the user through the game.
+3. Ability to relay the information off the sensors and motors, back to the web portal / dashboard.
 
 
 ### Game
